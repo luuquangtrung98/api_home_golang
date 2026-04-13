@@ -1,0 +1,1 @@
+.\node_modules\.bin\forever start -l %cd%\forever.log -a -e %cd%\forevererror.log --pidFile %cd%\forever.pid -c "node --max-old-space-size=4096" app.js --prod

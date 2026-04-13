@@ -1,0 +1,1 @@
+find /tps/api_home/log/ -type f -mtime 0 -exec rm {} +

@@ -1,0 +1,21 @@
+ version: "3.8"
+ services:
+   tps_api_home_fss:
+          container_name: compose_tps_api_home_fss
+          restart: always
+          build: .
+          network_mode: host
+          volumes:
+            - ./log:/api_service/log
+            - ./config:/api_service/config
+            - ./api:/api_service/api
+            - ./templates:/api_service/templates
+            - ./RSA_KEY:/api_service/RSA_KEY
+            - ./mntt/F_drive:/api_service/Files
+            
+            - ./MPCONTRACT_VIEW:/api_service/MPCONTRACT_VIEW
+            - ../share_drive/MPORDER_VIEW:/api_service/MPORDER_VIEW
+            - ../share_drive/Bond_Files:/api_service/file
+            - ../share_drive/File_promotion:/api_service/File_promotion
+          environment:
+            - NODE_ENV=production

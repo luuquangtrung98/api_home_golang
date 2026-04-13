@@ -1,0 +1,1 @@
+.\node_modules\.bin\forever stop -l %cd%\forever.log -a -e %cd%\forevererror.log --pidFile %cd%\forever.pid app.js
